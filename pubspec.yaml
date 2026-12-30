@@ -1,0 +1,18 @@
+name: keyboard_safe_form
+description: "Keyboard-safe Flutter forms that keep fields and the submit button visible, reserve error space, and chain focus without layout jumps."
+version: 0.1.0
+homepage: https://github.com/romaan-khan/keyboard_safe_form
+repository: https://github.com/romaan-khan/keyboard_safe_form
+issue_tracker: https://github.com/romaan-khan/keyboard_safe_form/issues
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+topics:
+  - ui
+  - widgets
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
